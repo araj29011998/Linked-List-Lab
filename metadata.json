@@ -1,0 +1,6 @@
+{
+  "name": "Linked List Simulator",
+  "description": "An interactive, educational visualizer and simulator for Singly, Doubly, and Circular Linked Lists designed for Data Structure labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
